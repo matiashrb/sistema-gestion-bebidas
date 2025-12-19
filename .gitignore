@@ -1,0 +1,11 @@
+# Ignorar basura de Node (Frontend)
+node_modules/
+dist/
+.env
+
+# Ignorar basura de .NET (Backend)
+bin/
+obj/
+.vs/
+*.user
+appsettings.Development.json
